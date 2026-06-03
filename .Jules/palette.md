@@ -1,0 +1,3 @@
+## 2025-05-23 - HUD State Mapping for Screen Readers
+**Learning:** For fast-paced 3D games, mapping visual HUD states (like progress bars) to `aria-valuenow` ensures that assistive technologies can programmatically access real-time game data without relying on visual-only cues. However, high-frequency metrics like speedometers should avoid `aria-live` regions to prevent overwhelming screen reader users with constant announcements.
+**Action:** Always synchronize `aria-valuenow` in the main update loop of HUD components and use descriptive `aria-label` attributes for numerical displays to provide context.
