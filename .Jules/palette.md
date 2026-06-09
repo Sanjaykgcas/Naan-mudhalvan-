@@ -1,0 +1,3 @@
+## 2025-06-09 - HUD Accessibility for Fast-Paced Metrics
+**Learning:** For high-frequency numerical HUD elements like speedometers or progress bars in 3D games, avoid using `aria-live="polite"`. This prevents screen readers from flooding the user with constant announcements as the values change every frame. Instead, use static `aria-label` for context and standard `role="progressbar"` with `aria-valuenow` to maintain accessibility state that can be queried by assistive tech without unsolicited interruptions.
+**Action:** Map dynamic visual states to `aria-valuenow` and provide descriptive `aria-label`s rather than live regions for game-critical, rapidly changing metrics.
