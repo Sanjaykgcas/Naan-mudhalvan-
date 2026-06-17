@@ -1,0 +1,3 @@
+## 2025-05-23 - HUD Accessibility and Intuition
+**Learning:** For fast-paced 3D game HUDs, visual-only indicators like progress bars for nitro or numerical speedometers lack context for screen readers and can be non-intuitive for sighted users if unlabeled. Using `role="region"` and `aria-label` provides a landmark, while explicit text labels (e.g., 'NITRO') improve immediate recognition.
+**Action:** Always wrap HUD elements in a landmark region, provide `aria-label` for numerical displays, and ensure progress bars have `role="progressbar"` with synchronized `aria-valuenow` and clear text labels.
