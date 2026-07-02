@@ -1,0 +1,3 @@
+## 2025-05-23 - HUD Accessibility and Intuition in 3D Games
+**Learning:** In fast-paced 3D games, visual HUD elements like progress bars are often used without text labels or ARIA state, making them inaccessible and sometimes unintuitive. Mapping visual states to `aria-valuenow` and `role='progressbar'` ensures screen reader accessibility, while adding persistent text labels (e.g., 'NITRO') clarifies the metric's purpose at a glance.
+**Action:** Always synchronize dynamic UI values with corresponding ARIA attributes (like `aria-valuenow`) in their `update` methods and ensure every graphical meter has a supporting text label.
