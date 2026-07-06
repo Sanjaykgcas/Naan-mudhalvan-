@@ -1,0 +1,3 @@
+## 2025-05-23 - HUD Accessibility and Nitro Clarity
+**Learning:** For fast-paced 3D games, HUD elements like progress bars must map visual states to `aria-valuenow` and `role='progressbar'`. Adding a persistent text label (e.g., 'NITRO') above metric bars improves user intuition and visual clarity. Synchronizing ARIA attributes during high-frequency updates (e.g., speed/nitro changes) is critical for maintaining an accurate accessibility state.
+**Action:** Always include semantic labels and ARIA progress attributes for game HUD metrics. Ensure numeric values are converted to strings when using `setAttribute`.
